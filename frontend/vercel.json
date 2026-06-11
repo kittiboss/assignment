@@ -6,7 +6,7 @@
     },
     {
       "source": "/backend/:path*",
-      "destination": "https://go-backend-ecsv.onrender.com/:path*"
+      "destination": "https://assignment-9fkq.onrender.com/:path*"
     }
   ]
 }
