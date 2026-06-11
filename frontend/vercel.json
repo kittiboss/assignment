@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://users-api-qdhv.onrender.com/:path*"
+    },
+    {
+      "source": "/backend/:path*",
+      "destination": "https://go-backend-ecsv.onrender.com/:path*"
+    }
+  ]
+}

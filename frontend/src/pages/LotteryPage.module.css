@@ -1,0 +1,234 @@
+.doc {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 40px 32px 80px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #111;
+}
+
+/* ── Hero ── */
+.hero {
+  margin-bottom: 48px;
+  padding-bottom: 24px;
+  border-bottom: 2px solid #306d29;
+}
+
+.heroTitle {
+  font-size: 28px;
+  font-weight: 800;
+  margin: 0 0 6px;
+  color: #0d530e;
+}
+
+.heroSub {
+  font-size: 13px;
+  color: #306d29;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* ── Sections ── */
+.section {
+  margin-bottom: 48px;
+}
+
+.h2 {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e7e1b1;
+  color: #0d530e;
+}
+
+.h3 {
+  font-size: 14px;
+  font-weight: 700;
+  margin: 20px 0 8px;
+  color: #306d29;
+}
+
+/* ── Table ── */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+.table th {
+  text-align: left;
+  padding: 8px 12px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #306d29;
+  background: #e7e1b1;
+  border-bottom: 2px solid #c8c18a;
+}
+
+.table td {
+  padding: 9px 12px;
+  border-bottom: 1px solid #e7e1b1;
+  vertical-align: top;
+}
+
+.table tr:last-child td {
+  border-bottom: none;
+}
+
+.table code {
+  background: #e7e1b1;
+  padding: 1px 5px;
+  border-radius: 3px;
+  font-size: 12px;
+}
+
+/* ── Code blocks ── */
+.code {
+  background: #1a2e1a;
+  color: #c8e6c8;
+  padding: 16px 20px;
+  border-radius: 8px;
+  font-size: 12px;
+  line-height: 1.6;
+  overflow-x: auto;
+  margin: 12px 0;
+  white-space: pre;
+  border: 1px solid #306d29;
+}
+
+.codeInline {
+  background: #1a2e1a;
+  color: #c8e6c8;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  line-height: 1.6;
+  display: block;
+  margin: 6px 0;
+  white-space: pre;
+  border: 1px solid #306d29;
+}
+
+/* ── Cards ── */
+.grid2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+@media (max-width: 640px) {
+  .grid2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card {
+  border: 1px solid #e7e1b1;
+  border-radius: 8px;
+  padding: 16px 20px;
+  background: #fffef5;
+}
+
+.cardTitle {
+  font-size: 13px;
+  font-weight: 700;
+  margin: 0 0 10px;
+}
+
+/* ── List ── */
+.list {
+  padding-left: 18px;
+  margin: 0;
+}
+
+.list li {
+  margin-bottom: 6px;
+}
+
+/* ── Steps ── */
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.step {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.stepNum {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #306d29;
+  color: #fbf5dd;
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2px;
+}
+
+/* ── Summary grid ── */
+.summaryGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border: 1px solid #e7e1b1;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.summaryItem {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 16px;
+  padding: 12px 16px;
+  border-bottom: 1px solid #e7e1b1;
+  font-size: 13px;
+}
+
+.summaryItem:last-child {
+  border-bottom: none;
+}
+
+.summaryLabel {
+  font-weight: 600;
+  color: #306d29;
+}
+
+/* ── Summary paragraph ── */
+.summary {
+  background: #e8f5e3;
+  border: 1px solid #a8d5a0;
+  border-left: 4px solid #306d29;
+  border-radius: 6px;
+  padding: 16px 20px;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.summary p {
+  margin: 0;
+}
+
+/* ── inline code in body text ── */
+p code,
+li code {
+  background: #e7e1b1;
+  padding: 1px 5px;
+  border-radius: 3px;
+  font-size: 12px;
+  color: #0d530e;
+}

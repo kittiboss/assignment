@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+package users;
+
+service UsersService {
+  rpc GetDepartmentSummary (GetDepartmentSummaryRequest) returns (GetDepartmentSummaryResponse);
+}
+
+message GetDepartmentSummaryRequest {}
+
+message DepartmentSummary {
+  int32 male = 1;
+  int32 female = 2;
+  string age_range = 3;
+  map<string, int32> hair = 4;
+  map<string, string> address_user = 5;
+}
+
+message GetDepartmentSummaryResponse {
+  map<string, DepartmentSummary> departments = 1;
+}
